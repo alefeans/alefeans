@@ -5,20 +5,6 @@
 While you're here, feel free to explore my projects and check out my articles [here](https://alefeans.medium.com/) 🚀  
 
 ---
-<!-- [![Github Status](https://github-readme-stats.vercel.app/api?username=alefeans&theme=dracula&show_icons=true&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alefeans&hide=html&layout=compact&theme=dracula&hide_border=true)](https://github.com/anuraghazra/github-readme-stats) -->
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=alefeans&theme=dracula&show_icons=true&hide_border=true"
-    height="160"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alefeans&hide=html&layout=compact&theme=dracula&hide_border=true"
-    height="160"
-  />
-</p>
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=go,py,js,ts,clojure,react,postgres,mongo,kafka,vscode,docker,kubernetes,aws,linux&theme=dark" />
