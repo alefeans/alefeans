@@ -7,7 +7,7 @@ While you're here, feel free to explore my projects and check out my articles [h
 ---
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,py,js,ts,clojure,react,postgres,mongo,redis,kafka,neovim,docker,kubernetes,aws,linuxi=go,py,js,ts,clojure,react,postgres,mongo,kafka,vscode,docker,kubernetes,aws,linux&theme=darktheme=dark" />
+    <img src="https://skillicons.dev/icons?i=go,py,js,ts,clojure,react,postgres,mongo,redis,kafka,neovim,docker,kubernetes,aws,linux&theme=dark" />
   </a>
 </p>
 
