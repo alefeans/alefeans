@@ -1,8 +1,10 @@
-## Hi there!  
+## Hi there! 👋
 
-**I'm Álefe (א)**, a Software Engineer passionate about learning and exploring new ideas. Mainly interested in Software Engineering, AI, Mathematics, and Cyber Security.  
+**I'm Álefe (א)**, a Software Engineer passionate about learning and exploring new ideas. Mainly interested in Software Engineering, AI, Mathematics, Cyber Security, and Music.
 
-While you're here, feel free to explore my projects and check out my articles [here](https://alefeans.medium.com/) 🚀  
+I write on my blog at **[alefeans.github.io](https://alefeans.github.io/)**, and my older articles (in Portuguese) are still on **[Medium](https://medium.com/@alefeans/)** ✍️
+
+While you're here, feel free to explore my projects 🚀
 
 ---
 <p align="center">
@@ -12,6 +14,9 @@ While you're here, feel free to explore my projects and check out my articles [h
 </p>
 
 <p align="center">
+  <a href="https://alefeans.github.io/">
+    <img alt="Blog alefeans.github.io" src="https://img.shields.io/badge/alefeans.github.io-FF5D01?&logo=Astro&logoColor=white&style=for-the-badge" />
+  </a>
   <a href="https://www.linkedin.com/in/alefe-da-silva/">
     <img alt="Linkedin Alefe Silva" src="https://img.shields.io/badge/Álefe_Silva-blue?&logo=Linkedin&logoColor=white&style=for-the-badge&link=https://www.linkedin.com/in/alefe-da-silva/" />
   </a>
