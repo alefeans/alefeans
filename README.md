@@ -2,9 +2,9 @@
 
 **I'm Álefe (א)**, a Software Engineer passionate about learning and exploring new ideas. Mainly interested in Software Engineering, AI, Mathematics, Cyber Security, and Music.
 
-I write on my blog at **[alefeans.github.io](https://alefeans.github.io/)**, and my older articles (in Portuguese) are still on **[Medium](https://medium.com/@alefeans/)** ✍️
+I write on my blog at **[alefeans.github.io](https://alefeans.github.io/)**, and my older articles (in Portuguese) are still on **[Medium](https://medium.com/@alefeans/)**.
 
-While you're here, feel free to explore my projects 🚀
+While you're here, feel free to explore my projects.
 
 ---
 <p align="center">
